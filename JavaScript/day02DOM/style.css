@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+   
+}
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(20, 20, 20);
+}
+#box{
+    height: 500px;
+    width: 500px;
+    background-color:rgb(20, 130, 120);
+    border: 4px white solid;
+    border-radius: 10px;
+}
+button{
+    margin-top: 20px;
+    height: 80px;
+    width: 200px;
+    background-color: crimson;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+   font-size: 35px;
+}
+button:active{
+    scale: 0.95;
+} */
+ main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: black;
+    gap: 20px;
+    height: 100%;
+    width: 100%;
+ }
+ h1{
+    font-size: 100px;
+    background-color:rgb(168, 212, 168);
+    padding: 10px 50px;
+    border-radius: 10px;
+    font-family:monospace;
+ }
+ h2 {
+    color: white;
+    font-size: 30px;
+    font-family: monospace;
+    text-align: center;
+}
+
+#guess {
+    background-color: green;
+}
+ button{
+    margin-top: 20px;
+    height: 80px;
+    width: 200px;
+    background-color: crimson;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+   font-size: 35px;
+}
+button:active{
+    scale: 0.95;
+} 
