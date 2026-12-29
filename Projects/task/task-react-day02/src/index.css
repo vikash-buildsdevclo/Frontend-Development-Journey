@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+.navbar {
+  width: 100%;
+  height: 65px;
+  padding: 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.navLinks {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+}
+
+.navLinks a {
+  text-decoration: none;
+  color: #222;
+  font-size: 13px;
+}
+
+.bookButton {
+  background: #101c2d;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.bookButton:active{
+    scale: 0.97;
+}
+/* Main Website */
+
+body {
+  background: #f5f6f8;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  max-width: 1440px;
+  margin: auto;
+  padding: 20px 35px;
+}
+
+/* Hero Section */
+
+.hero {
+  width: 100%;
+  min-height: 450px;
+  margin-top: 10px;
+  border-radius: 15px;
+  overflow: hidden;
+
+  background-image: url(https://vivasport.be/_next/image?url=%2Fimages%2Fdestinations%2Fpadel%2Ftraining-02.jpg&w=384&q=75);
+
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  text-align: center;
+  color: white;
+
+  padding: 70px 20px;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.hero-content p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 18px 0;
+}
+
+.hero-btn {
+  background: #101c2d;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #263c59;
+  transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  #root {
+    padding: 15px;
+  }
+
+  .hero {
+    min-height: 400px;
+    padding: 65px 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+}
+
+/* ABOUT SECTION */
+
+.about {
+  padding: 65px 10px;
+}
+
+.about-heading {
+  margin-bottom: 30px;
+}
+
+.about-heading span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #777;
+}
+
+.about-heading h2 {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-top: 12px;
+}
+
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.about-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.about-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card-content p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #777;
+}
+
+@media (max-width: 768px) {
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stats {
+  padding: 60px 10px;
+  margin-top: 30px;
+  background: white;
+  border-radius: 15px;
+}
+
+.stats > h2 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 35px;
+}
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stats-card {
+  text-align: center;
+  padding: 25px 10px;
+  border-right: 1px solid #ddd;
+}
+
+.stats-card:last-child {
+  border: none;
+}
+
+.stats-card h2 {
+  font-size: 35px;
+  color: #101c2d;
+}
+
+.stats-card p {
+  margin-top: 10px;
+  color: #777;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .stats-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* SERVICES SECTION */
+
+.services {
+  padding: 70px 10px;
+}
+
+.services-heading {
+  margin-bottom: 30px;
+}
+
+.services-heading span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #777;
+}
+
+.services-heading h2 {
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 12px 0;
+  font-weight: 500;
+}
+
+.services-heading p {
+  font-size: 13px;
+  color: #777;
+  max-width: 450px;
+  line-height: 1.6;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.service-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+.service-content {
+  padding: 22px;
+}
+
+.service-content h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.service-content p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.service-content a {
+  text-decoration: none;
+  color: #101c2d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .services-container {
+    grid-template-columns: 1fr;
+  }
+}
+
