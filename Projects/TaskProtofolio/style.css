@@ -1,0 +1,213 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f4f2;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #171717;
+}
+
+.main-container {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+}
+.navbar {
+    width: 100%;
+    height: 100px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    position: relative;
+    z-index: 5;
+}
+.logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin-right: 35px;
+}
+.navLink {
+    color: #222;
+    text-decoration: none;
+    font-size: 15px;
+}
+.navLink:hover {
+    opacity: 0.5;
+}
+.book-btn {
+    margin-left: auto;
+    border: none;
+    background: transparent;
+    text-decoration: underline;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.book-btn:active {
+    scale: 0.97;
+}
+
+
+/* HERO SECTION */
+
+.hero-section {
+    width: 100%;
+    height: calc(100vh - 100px);
+    min-height: 650px;
+    position: relative;
+    background: #f4f4f2;
+}
+
+
+/* STATISTICS */
+
+.stats {
+    position: absolute;
+    top: 12%;
+    left: 13.5%;
+    display: flex;
+    gap: 65px;
+    z-index: 2;
+}
+
+.stat h2 {
+    font-size: 50px;
+    font-weight: 300;
+    margin-bottom: 5px;
+}
+
+.stat p {
+    font-size: 16px;
+    color: #777;
+}
+
+
+/* HERO CONTENT */
+
+.hero-content {
+    position: absolute;
+    top: 38%;
+    left: 13.5%;
+    z-index: 3;
+}
+
+.hero-title {
+    font-size: clamp(100px, 15vw, 220px);
+    font-weight: 300;
+    letter-spacing: -10px;
+    line-height: 0.95;
+}
+
+.subtitle {
+    font-size: 19px;
+    margin-top: 18px;
+}
+
+
+/* PROFILE IMAGE */
+
+.hero-image {
+    position: absolute;
+    right: 5%;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 1;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: bottom;
+    filter: grayscale(100%);
+}
+
+
+/* SCROLL */
+
+.scroll-down {
+    position: absolute;
+    bottom: 6%;
+    left: 13.5%;
+    font-size: 17px;
+    z-index: 4;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: 75px;
+        gap: 15px;
+    }
+
+    .logo {
+        width: 35px;
+        height: 35px;
+        margin-right: auto;
+    }
+
+    .navLink {
+        display: none;
+    }
+
+    .book-btn {
+        font-size: 13px;
+    }
+
+    .hero-section {
+        height: 850px;
+    }
+
+    .stats {
+        left: 6%;
+        top: 7%;
+        gap: 30px;
+    }
+
+    .stat h2 {
+        font-size: 35px;
+    }
+
+    .stat p {
+        font-size: 12px;
+    }
+
+    .hero-content {
+        left: 6%;
+        top: 30%;
+    }
+
+    .hero-title {
+        font-size: clamp(90px, 19vw, 140px);
+        letter-spacing: -6px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 55%;
+        right: 0;
+    }
+
+    .scroll-down {
+        left: 6%;
+        bottom: 4%;
+        font-size: 14px;
+    }
+}
