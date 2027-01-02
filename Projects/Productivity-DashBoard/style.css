@@ -1,0 +1,803 @@
+:root {
+     --pri: #0B1120;
+    --sec: #7C3AED;
+    --tri1: #A78BFA;
+    --tri2: #F8FAFC;
+}
+
+@font-face {
+    font-family: aeonik;
+    font-weight: 200;
+    src: url(./Aeonik-Light.ttf);
+}
+
+@font-face {
+    font-family: aeonik;
+    font-weight: 500;
+    src: url(./Aeonik-Regular.ttf);
+}
+
+@font-face {
+    font-family: aeonik;
+    font-weight: 700;
+    src: url(./Aeonik-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:aeonik;
+    color: var(--pri);
+}
+
+.fullElem h1,
+.fullElem h2 {
+    color: #fff;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    font-weight: 700;
+    background-color: var(--sec);
+
+}
+section.allElems{
+      height: 100%;
+      width: 100%;
+      padding: 18px;
+      position: absolute;
+      overflow: auto;
+}
+.allElems header{
+      grid-column: 1 / -1;
+      height: 216px;
+      width: 100%;
+     background-image: url(https://images.unsplash.com/photo-1510524872930-adcab8f7b0f2?q=80&w=2073&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+      margin-bottom: 6px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 32px;
+}
+.dashboard-topbar {
+      grid-column: 1 / -1;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 58px;
+      padding: 0 20px;
+      border-radius: 8px;
+      background-color: var(--tri1);
+}
+
+.dashboard-topbar h1 {
+      color: var(--pri);
+      font-size: 20px;
+}
+
+header .header1 h1 {
+    order: 3;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+header .header1 h2 {
+    order: 1;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+header .header1 h4 {
+    order: 2;
+    font-weight: 500;
+    font-size: clamp(38px, 5vw, 58px);
+    margin: 4px 0 8px;
+}
+
+header .header1 {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+}
+
+header .header2 h2 {
+    font-weight: 700;
+    font-size: 56px;
+}
+
+header .header2 h4 {
+    font-weight: 500;
+    margin: 0 0 24px;
+    font-size: 24px;
+}
+
+header .header2 h3 {
+    font-weight: 500;
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+header {
+    position: relative;
+}
+
+.theme {
+    padding: 9px 16px;
+    border: 0;
+    border-radius: 8px;
+    background-color: var(--tri2);
+    color: var(--pri);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+section.allElems .allFeatures{
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 40px;
+}
+.elem{
+background-color: #f09904;
+height: 400px;
+width: 330px;
+border-radius:10px ;
+overflow: hidden;
+position: relative;
+transition: all ease 0.2s;
+cursor: pointer;
+box-shadow: 5px 5px 20px rgba(0,0,0,0.2);
+}
+.elem img{
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+}
+.elem h2{
+      position: absolute;
+      bottom: 5%;
+       font-weight: 500;
+      font-size: 35px;
+      right: 5%;
+
+
+}
+.elem:active{
+      scale: 0.97;
+}
+.fullElem{
+      height: 100%;
+      width: 100%;
+      background-color: var(--sec);
+      padding: 40px;
+      display: none;
+      position: absolute;
+}
+.back{
+      position: absolute;
+      right: 5%;
+      background-color: var(--tri2);
+      border-radius: 10px;
+      padding: 15px 22px;
+      border: none;
+      font-size: 25px;
+      font-weight: 500;
+      cursor: pointer;
+}
+.back:active{
+      scale: 0.97;
+}
+/* .todo-list-fullpage{
+      display: block;
+} */
+.todo-list-fullpage h2{
+font-size: 75px;
+}
+.todo-list-fullpage .todo-container{
+      height: 80%;
+      width: 100%;
+      margin-top: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+}
+.todo-list-fullpage .todo-container .addTask{
+width: 33%;
+background-color: var(--tri1);
+height: 100%;
+border-radius: 20px;
+}
+.todo-list-fullpage .todo-container .allTask{
+      width: 65%;
+background-color: var(--tri2);
+height: 100%;
+border-radius: 20px;
+}
+.todo-list-fullpage .todo-container .addTask form{
+     display: flex;
+     flex-direction: column;
+     align-items: flex-start;
+     padding: 30px; 
+}
+.todo-container .addTask form #task-input{
+      padding: 10px 20px;
+      width: 100%;
+      font-size: 28px;
+      background-color: var(--tri2);
+      border-radius: 5px;
+      border: none;
+      outline: none;
+      margin-bottom: 20px;
+      font-weight: 500;
+}
+.todo-container .addTask form textarea{
+      padding: 15px 25px;
+      width: 100%;
+      font-size: 28px;
+      background-color: var(--tri2);
+      border-radius: 5px;
+        font-weight: 500;
+      border: none;
+      outline: none;
+      margin-bottom: 20px;
+}
+.todo-container .addTask form button{
+      padding: 15px 25px;
+      width: 100%;
+      font-size: 26px;
+      background-color: var(--tri2);
+      border-radius: 5px;
+      border: none;
+      outline: none;
+      margin-bottom: 20px;
+    transition: all ease 0.3s;
+    overflow: auto;
+}
+.todo-container .addTask form button:active{
+      scale: 0.96;
+}
+
+.todo-list-fullpage .todo-container .allTask{
+      width: 65%;
+background-color: var(--tri2);
+height: 100%;
+border-radius: 20px;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 30px;
+overflow: auto;
+}
+.task{
+      display: flex;
+      align-items: center;
+      justify-content:space-between;
+      width: 100%;
+      background-color: var(--tri1);
+      padding: 20px 30px;
+      margin-bottom:10px;
+      border-radius: 10px;
+}
+.task h5{
+      color: var(--pri);
+      font-size: 30px;
+      display: flex-start;
+      align-items: center;
+      gap: 5px;
+}
+.task h5 span{
+     background-color: red;
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 50px;
+}
+.task h5 span.true{
+opacity: 1;
+}
+.task h5 span.false{
+      opacity: 0;
+}
+.task button{
+      padding:15px;
+      color: var(--pri);
+      background-color:var(--tri2);
+      font-size: 18px;
+      border-radius: 5px;
+      border: none;
+      font-weight: 600;
+}
+.task button:active{
+      scale: 0.97;
+}
+.mark-imp{
+     display: flex;
+     align-items: center;
+     justify-content: flex-start;
+    padding:10px 10px ;
+    margin-bottom: 20px;
+     width: 100%;
+      gap: 30px;
+}
+.mark-imp input{
+   scale: 2;
+
+}
+.mark-imp label{
+font-size: 20px;
+
+}
+/* .daily-planner-fullpage{
+      display: block;
+} */
+.daily-planner-fullpage h2{
+font-size: 70px;
+}
+.daily-planner-fullpage .day-planner{
+background-color: var(--tri1);
+height: 85%;
+margin-top: 40px;
+width: 100%;
+border-radius: 10px;
+padding: 30px;
+display: flex;
+flex-wrap:wrap ;
+align-items: flex-start;
+justify-content: space-between;
+overflow: auto;
+
+}
+.daily-planner-fullpage .day-planner .day-planner-time{
+      display: flex;
+      align-items: center;
+      position:relative;
+      width:49%;
+      margin-bottom: 15px;
+}
+.day-planner .day-planner-time p{
+      position: absolute;
+      top: 12%;
+      left: 2%;
+      font-size: 18px;
+      color: var(--tri2);
+}
+.day-planner .day-planner-time input{
+      padding: 20px 45px ;
+      width: 100%;
+      background-color: var(--pri);
+      width: 100%;
+      border-radius: 5px;
+      border: none;
+      font-size: 32px;
+      padding-top: 34px;
+      outline: none;
+      color: white;
+}
+.Motivation-fullpage{
+      position: relative;
+}
+
+.Motivation-fullpage .motivation-container{
+      height: 600px;
+      width: 80%;
+      position: absolute;
+      border-radius: 50px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50% , -50%);
+}
+.Motivation-fullpage .motivation-container::after{
+      content:'';
+      height: 100%;
+      width: 100%;
+      position: absolute;
+      background-color:rgb(187, 255, 0);
+      border-radius: 50px;
+      scale: 1.15;
+      filter: blur(100px);
+      z-index: 8;
+}
+.Motivation-fullpage .motivation-container .motivation-wrapper{
+      z-index: 10;
+      position: absolute;
+
+      width: 100%;
+
+   background-color:rgb(22, 189, 255);
+   padding: 17px;
+      border-radius: 30px;
+      border: 6px solid var(--pri);
+}
+.motivation-1{
+      /* height: 60px; */
+     display: flex;
+     align-items: center;
+     justify-content: flex-start;
+}
+.motivation-1 h2{
+       background-color: var(--tri1);
+      padding: 30px;
+      border-radius: 20px;
+      font-size: 40px;
+      width: fit-content;
+      font-weight: 500;
+      text-align: right;
+}
+.motivation-2{
+      margin-top:40px;
+      margin-bottom:40px;
+      padding: 30px;
+}
+.motivation-2 h1{
+      font-size: 65px;
+      font-weight: 700;
+      color: darkslateblue;
+}
+.motivation-3{
+     display: flex;
+     align-items: center;
+     justify-content: flex-end;
+     
+}
+.motivation-3 h2{
+       /* height: 60px; */
+      background-color: var(--tri1);
+      padding: 30px;
+      border-radius: 20px;
+      font-size: 40px;
+      width: fit-content;
+      font-weight: 500;
+      text-align: right;
+}
+.Motivation-fullpage .motivation-container .motivation-wrapper img{
+      height: 130px;
+      position: absolute;
+      right: 5%;
+      opacity: 0.4;
+      top:5%;
+
+
+}
+.pomodoro-fullpage{
+      position: relative;
+}
+.pomodoro-fullpage h2{
+      font-size: 50px;
+}
+.pomodoro-fullpage .pomo-timer{
+      position: absolute;
+      top: 45%;
+      left: 50%;
+      transform: translate(-50% , -50%);
+      text-align: center;
+}
+.pomo-timer h1{
+font-size: 170px;
+}
+.pomo-timer button{
+ background-color: var(--tri1);
+padding: 15px 40px;
+font-size: 30px;
+margin: 10px;
+border-radius: 5px;
+border: none;
+box-shadow: 5px 5px 0px var(--pri);
+transition: all ease 0.1s ;
+font-weight: 700;
+}
+.pomo-timer button:active{
+box-shadow: 0px 0px 0px var(--pri);
+}
+.pomodoro-fullpage .session{
+      position: absolute;
+      top: 20%;
+      left: 50%;
+      transform: translate(-50%,0);
+      background-color:rgba(0, 128, 0, 0.919);
+      padding: 15px 30px;
+      font-size: 30px;
+      border-radius: 5px;
+}
+
+.daily-gaols-fullpage {
+      overflow-y: auto;
+}
+
+.daily-goals-page {
+      min-height: 100%;
+      padding: 20px;
+}
+
+.daily-goals-heading {
+      margin: 0 140px 24px 0;
+}
+
+.daily-goals-heading p {
+      color: var(--tri2);
+      font-weight: 500;
+}
+
+.daily-goals-heading h1 {
+      margin-top: 6px;
+      font-size: clamp(32px, 5vw, 56px);
+}
+
+.daily-goals-content {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 24px;
+}
+
+.daily-goals-panel {
+      min-width: 0;
+      padding: 24px;
+      border-radius: 24px;
+      background-color: var(--tri2);
+}
+
+.daily-goals-panel h2 {
+      color: var(--pri);
+      font-size: 28px;
+}
+
+.daily-goals-panel-heading p {
+      margin-top: 6px;
+      opacity: 0.7;
+}
+
+.daily-goal-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+      list-style: none;
+}
+
+.daily-goal-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px;
+      border-radius: 16px;
+      background-color: var(--tri1);
+}
+
+.daily-goal-check {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      cursor: pointer;
+}
+
+.daily-goal-check input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--sec);
+      flex: 0 0 auto;
+}
+
+.daily-goal-icon {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      place-items: center;
+      border-radius: 14px;
+      background-color: var(--tri2);
+      font-size: 13px;
+}
+
+.daily-goal-copy {
+      display: grid;
+      gap: 4px;
+}
+
+.daily-goal-copy strong {
+      font-size: 16px;
+}
+
+.daily-goal-copy small,
+.daily-goal-time {
+      font-size: 13px;
+      opacity: 0.7;
+}
+
+.daily-goal-time {
+      flex: 0 0 auto;
+}
+
+.daily-goals-chart {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      align-items: end;
+      gap: 14px;
+      margin-top: 24px;
+}
+
+.daily-goals-metric {
+      display: grid;
+      justify-items: center;
+      gap: 10px;
+      font-size: 13px;
+      text-align: center;
+}
+
+.daily-goals-progress-controls {
+      display: flex;
+      gap: 8px;
+}
+
+.daily-goals-progress-controls button {
+      display: grid;
+      width: 30px;
+      height: 30px;
+      place-items: center;
+      border: 0;
+      border-radius: 50%;
+      background-color: var(--tri1);
+      color: var(--pri);
+      font-size: 20px;
+      font-weight: 700;
+      cursor: pointer;
+}
+
+.daily-goals-progress-controls button:active {
+      scale: 0.94;
+}
+
+.daily-goals-bar {
+      display: flex;
+      align-items: end;
+      width: 100%;
+      height: 220px;
+      padding: 6px;
+      overflow: hidden;
+      border-radius: 32px;
+      background-color: var(--tri1);
+}
+
+.daily-goals-bar span {
+      display: flex;
+      align-items: end;
+      justify-content: center;
+      width: 100%;
+      min-height: 32px;
+      padding-bottom: 10px;
+      border-radius: 28px;
+      background-color: var(--sec);
+      transition: height 0.2s ease;
+}
+
+.daily-goals-bar b {
+      color: var(--tri2);
+      font-size: 13px;
+}
+
+.daily-goals-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 24px;
+      padding: 18px;
+      border-radius: 18px;
+      background-color: var(--tri1);
+}
+
+.daily-goals-summary h3 {
+      font-size: 18px;
+}
+
+.daily-goals-summary p {
+      margin-top: 5px;
+      font-size: 13px;
+      opacity: 0.7;
+}
+
+.daily-goals-summary > strong {
+      font-size: 32px;
+}
+
+.daily-goals-summary small {
+      font-size: 16px;
+      opacity: 0.7;
+}
+
+@media (max-width: 850px) {
+      .daily-goals-content {
+            grid-template-columns: 1fr;
+      }
+
+      .daily-goals-bar {
+            height: 160px;
+      }
+}
+
+@media (max-width: 520px) {
+      .daily-goals-page {
+            padding: 8px;
+      }
+
+      .daily-goals-panel {
+            padding: 16px;
+      }
+
+      .daily-goal-item {
+            padding: 10px;
+      }
+
+      .daily-goal-copy strong {
+            font-size: 14px;
+      }
+
+      .daily-goals-chart {
+            gap: 8px;
+      }
+
+      .daily-goals-metric {
+            font-size: 11px;
+      }
+}
+
+@media (max-width: 650px) {
+      section.allElems {
+            padding: 14px;
+      }
+
+      .dashboard-topbar h1 {
+            font-size: 17px;
+      }
+
+      .allElems header {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            height: auto;
+            min-height: 250px;
+            padding: 20px;
+      }
+
+      header .header1 {
+            grid-column: 1 / -1;
+      }
+
+      header .header1 h2 {
+            font-size: 22px;
+      }
+
+      header .header1 h4 {
+            font-size: clamp(30px, 8vw, 42px);
+      }
+
+      header .header2 {
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            align-items: center;
+            gap: 4px 12px;
+      }
+
+      header .header2 h2 {
+            font-size: 42px;
+      }
+
+      header .header2 h4 {
+            margin: 0;
+            font-size: 20px;
+      }
+
+      header .header2 h3 {
+            font-size: 13px;
+      }
+}

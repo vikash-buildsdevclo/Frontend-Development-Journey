@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Productivity Dashboard</title>
+<link rel="shortcut icon" href="./android-chrome-512x512.png" type="image/x-icon">
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="main">
+      
+      <section class="allElems">
+          <div class="allFeatures">
+            <div class="dashboard-topbar">
+                  <h1>Productivity Dashboard</h1>
+                  <button class="theme" type="button">Change Theme</button>
+            </div>
+            <header>
+                   <div class="header1">
+                    <h2>25 December 2026</h2>
+                    <h1>Bhopal (MP)</h1>
+                    <h4>Friday, 6:00 pm</h4>
+                </div>
+
+                <div class="header2">
+                    <h2>20°C</h2>
+                    <h4>Light rain</h4>
+                    <h3 class="precipitation">Precipitation: 35%</h3>
+                    <h3 class="humidity">Humidity: 49%</h3>
+                    <h3 class="wind">Wind: 10 km/h</h3>
+                </div>
+            </header>
+              <div class="todo elem" id="0">
+                  <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=85" alt="Pen writing a task in a notebook">
+               <h2>   To Do List </h2>
+            </div>
+            <div class="daily elem" id="1">
+                 <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=900&q=85" alt="Open planner on a desk">
+<h2> Daily Planner</h2>
+            </div>
+            <div class="moti elem" id="2">
+                   <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Mountain landscape at sunrise">
+<h2>  Motivation</h2>
+            </div>
+            <div class="pomo elem" id="3">
+                   <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Focused work setup with laptop">
+                 <h2> Pomodoro Timer</h2>
+            </div>
+            <div class="goals elem" id="4">
+                 <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=85" alt="Sunrise over a field for daily goal inspiration">
+             <h2>     Daily Goals</h2>
+            </div>
+          </div>
+      </section>
+      <section class="fullElem todo-list-fullpage">
+            <button class="back" id="0">Close</button>
+           <h2>Your personalised Task List</h2>
+           <div class="todo-container">
+            <div class="addTask">
+                 <form>
+                <input id="task-input" type="text" placeholder="Enter Task">
+                <textarea placeholder="Enter Details" name="" id="" cols="30" rows="10"></textarea>
+                <div class="mark-imp" >
+                  <input type="checkbox" id="check" name="important"><label for="check">Mark as Important!</label>
+                </div>
+                <button>Add Task</button>
+              </form>
+
+            </div>
+            <div class="allTask">
+            </div>
+           </div>
+      </section>
+       <section class="fullElem daily-planner-fullpage">
+  <button class="back" id="1">Close</button>
+           <h2>Plan your Day to be more Productive </h2>
+<div class="day-planner">  
+</div>
+      </section>
+       <section class="fullElem Motivation-fullpage">
+  <button class="back" id="2">Close</button>
+            <div class="motivation-fullPage-container">
+                  <div class="motivation-container">
+                  <div class="motivation-wrapper">
+                        <img src="./icons8-quotes-24.png" alt="">
+                      <div class="motivation-1">
+                        <h2>Quote of the Day</h2>
+                      </div> 
+                      <div class="motivation-2">
+                       <h1></h1>
+                      </div>
+                       <div class="motivation-3">
+                       <h2></h2>
+                      </div>
+                  </div>
+            </div>
+            </div>
+      </section>
+       <section class="fullElem pomodoro-fullpage">
+  <button class="back" id="3">Close</button>
+            <h2>Study with me!</h2>
+            <h4 class="session">Work Session</h4>
+            <div class="pomo-timer">
+                  <h1>25:00</h1>
+                  <button class="start-timer">Start</button>
+                  <button class="pause-timer">Pause</button>
+                  <button class="reset-timer">Reset</button>
+            </div>
+      </section>
+       <section class="fullElem daily-gaols-fullpage">
+  <button class="back" id="4">Close</button>
+           <div class="daily-goals-page">
+                 <div class="daily-goals-heading">
+                       <p>Make small steps count</p>
+                       <h1>Your Daily Goals</h1>
+                 </div>
+                 <div class="daily-goals-content">
+                       <section class="daily-goals-panel routine-panel">
+                             <div class="daily-goals-panel-heading">
+                                   <h2>Daily routine</h2>
+                                   <p>Build a routine that works for you</p>
+                             </div>
+                             <ul class="daily-goal-list">
+                                   <li class="daily-goal-item">
+                                         <label class="daily-goal-check">
+                                               <input type="checkbox" data-goal="hydration">
+                                               <span class="daily-goal-icon">01</span>
+                                               <span class="daily-goal-copy">
+                                                     <strong>Drink a glass of water</strong>
+                                                     <small>Start your day hydrated</small>
+                                               </span>
+                                         </label>
+                                         <span class="daily-goal-time">5 min</span>
+                                   </li>
+                                   <li class="daily-goal-item">
+                                         <label class="daily-goal-check">
+                                               <input type="checkbox" data-goal="meditation">
+                                               <span class="daily-goal-icon">02</span>
+                                               <span class="daily-goal-copy">
+                                                     <strong>Meditate to relax</strong>
+                                                     <small>Take a quiet moment for yourself</small>
+                                               </span>
+                                         </label>
+                                         <span class="daily-goal-time">10 min</span>
+                                   </li>
+                                   <li class="daily-goal-item">
+                                         <label class="daily-goal-check">
+                                               <input type="checkbox" data-goal="stretching">
+                                               <span class="daily-goal-icon">03</span>
+                                               <span class="daily-goal-copy">
+                                                     <strong>Stretch for 10 minutes</strong>
+                                                     <small>Give your body a gentle reset</small>
+                                               </span>
+                                         </label>
+                                         <span class="daily-goal-time">10 min</span>
+                                   </li>
+                                   <li class="daily-goal-item">
+                                         <label class="daily-goal-check">
+                                               <input type="checkbox" data-goal="walking">
+                                               <span class="daily-goal-icon">04</span>
+                                               <span class="daily-goal-copy">
+                                                     <strong>Go for a short walk</strong>
+                                                     <small>Get outside and move a little</small>
+                                               </span>
+                                         </label>
+                                         <span class="daily-goal-time">15 min</span>
+                                   </li>
+                             </ul>
+                       </section>
+                       <section class="daily-goals-panel progress-panel">
+                             <div class="daily-goals-panel-heading">
+                                   <h2>Your progress</h2>
+                                   <p>Today's activity</p>
+                             </div>
+                             <div class="daily-goals-chart">
+                                   <div class="daily-goals-metric">
+                                         <div class="daily-goals-bar"><span data-goal-progress="hydration"><b>0%</b></span></div>
+                                         <span>Hydration</span>
+                                         <div class="daily-goals-progress-controls">
+                                               <button type="button" data-goal="hydration" data-goal-action="decrease" aria-label="Decrease hydration progress">−</button>
+                                               <button type="button" data-goal="hydration" data-goal-action="increase" aria-label="Increase hydration progress">+</button>
+                                         </div>
+                                   </div>
+                                   <div class="daily-goals-metric">
+                                         <div class="daily-goals-bar"><span data-goal-progress="meditation"><b>0%</b></span></div>
+                                         <span>Meditation</span>
+                                         <div class="daily-goals-progress-controls">
+                                               <button type="button" data-goal="meditation" data-goal-action="decrease" aria-label="Decrease meditation progress">−</button>
+                                               <button type="button" data-goal="meditation" data-goal-action="increase" aria-label="Increase meditation progress">+</button>
+                                         </div>
+                                   </div>
+                                   <div class="daily-goals-metric">
+                                         <div class="daily-goals-bar"><span data-goal-progress="stretching"><b>0%</b></span></div>
+                                         <span>Stretching</span>
+                                         <div class="daily-goals-progress-controls">
+                                               <button type="button" data-goal="stretching" data-goal-action="decrease" aria-label="Decrease stretching progress">−</button>
+                                               <button type="button" data-goal="stretching" data-goal-action="increase" aria-label="Increase stretching progress">+</button>
+                                         </div>
+                                   </div>
+                                   <div class="daily-goals-metric">
+                                         <div class="daily-goals-bar"><span data-goal-progress="walking"><b>0%</b></span></div>
+                                         <span>Walking</span>
+                                         <div class="daily-goals-progress-controls">
+                                               <button type="button" data-goal="walking" data-goal-action="decrease" aria-label="Decrease walking progress">−</button>
+                                               <button type="button" data-goal="walking" data-goal-action="increase" aria-label="Increase walking progress">+</button>
+                                         </div>
+                                   </div>
+                             </div>
+                             <div class="daily-goals-summary">
+                                   <div>
+                                         <h3>Goals completed</h3>
+                                         <p class="daily-goals-message">Keep going, you're doing great!</p>
+                                   </div>
+                                   <strong><span class="daily-goals-completed">0</span> <small>/ 4</small></strong>
+                             </div>
+                       </section>
+                 </div>
+           </div>
+      </section>
+
+</div>
+
+   <script src="script.js"></script>   
+</body>
+</html>
